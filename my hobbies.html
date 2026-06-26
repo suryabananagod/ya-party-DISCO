@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>My Hobbies</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobbies</title>
+</head>
+<body>
+    <h1>My Hobbies</h1>
+    <ul>
+        <li>Reading books</li>
+        <li>Playing video games</li>
+        <li>Listening to music</li>
+        <li>Watching movies</li>
+    </ul>
+    <p>These are some of my favorite hobbies that I enjoy in my free time.</p>
+    <button onclick="alert('Thank you for visiting my hobbies page!')">Click me!</button>
+    <button onclick="entername()">Enter Name</button>
+    <script>
+        function showinterest() {
+            alert("I am passionate about my hobbies and love to spend time on them!");
+        }
+        function thanks() {
+            alert("Thank you for visiting my hobbies page!");
+        }
+        function entername() {
+            let name = prompt("Please enter your name:");
+            if (name) {
+                alert("Hello, " + name + "! Welcome to my hobbies page!");
+                alert("free good sentance - " + name + ", is a great person to have as a friend, and is nice and loyal!");
+            } else {
+                alert("You didn't enter a name.");
+            }
+        }
+        </script>
+        <style>
+            .body {
+                background-color: chocolate;
+                padding: 20px;
+            }
+        </style>
+</body>
+</html>
